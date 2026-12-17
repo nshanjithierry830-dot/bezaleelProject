@@ -24,7 +24,7 @@ snack:[{n:'Dining / bar',type:'rest',w:8,l:6},{n:'Kitchen',type:'kit',w:4,l:3.5}
 shop:[{n:'Shop floor',type:'rec',w:8,l:6},{n:'Office',type:'off',w:4,l:3},{n:'Store',type:'store',w:4,l:3},{n:'Toilet',type:'bath',w:2,l:1.5}]};
 function esc(s){return String(s==null?'':s).replace(/[&<>"']/g,function(c){return {'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]})}
 function P(k){var o=window.SP.get('prices',{});return o[k]!=null?+o[k]:PR[k][2]}
-function CT(){return window.SP.get('contact',{email:'info@bezaleel.com',tel:'+000 000 000 000'})}
+function CT(){return window.SP.get('contact',{email:'nshanjithierry830@gmail.com',tel:'+237 674 306 334'})}
 function money(v){return X.CUR+Math.round(+v).toLocaleString(undefined,{maximumFractionDigits:0})}
 function cl(v,a,b){return Math.max(a,Math.min(b,v))}
 function rd(v){return Math.round(v*100)/100}
